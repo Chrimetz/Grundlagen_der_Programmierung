@@ -1,4 +1,4 @@
-package Lecture.Sorting;
+package Lecture.Datastructures.Sorting;
 
 public class BubbleSort {
     public static void main(String[] args) {

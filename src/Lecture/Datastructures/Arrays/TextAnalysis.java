@@ -1,6 +1,4 @@
-package Lecture.Sorting;
-
-import java.util.Locale;
+package Lecture.Datastructures.Arrays;
 
 public class TextAnalysis {
     public static void main(String[] args){
