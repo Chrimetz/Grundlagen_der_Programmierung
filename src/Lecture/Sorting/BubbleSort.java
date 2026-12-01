@@ -3,8 +3,28 @@ package Lecture.Sorting;
 public class BubbleSort {
     public static void main(String[] args) {
         int[] array = {1, 10, 8, 4, 3, 0};
-        bubbleSort(array);
+        bubbleSortWhile(array);
         printArray(array);
+    }
+
+    public static void bubbleSortWhile(int[] array) {
+        int count = 0;
+        boolean swapped;
+        do {
+            swapped = false;
+            for (int j = 0; j < array.length - 1; j++) {
+                if (array[j] > array[j + 1]) {
+                    // swap array[j] and array[j+1]
+                    int temp = array[j];
+                    array[j] = array[j + 1];
+                    array[j + 1] = temp;
+                    swapped = true;
+                }
+                count++;
+                System.out.println("Vergleich " + (count) + ": " + array[j] + " und " + array[j + 1]);
+                printArray(array);
+            }
+        } while (swapped);
     }
 
     public static void bubbleSort(int[] array) {
