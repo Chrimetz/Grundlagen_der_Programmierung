@@ -5,8 +5,8 @@ import java.util.Locale;
 public class TextAnalysis {
     public static void main(String[] args){
         TextAnalysis analysis = new TextAnalysis();
-        String text = "Software Engineering ist wichtig . " +
-                " Software Engineering macht Systeme wartbar .";
+        String text = "Software Engineering ist wichtig " +
+                " Software Engineering macht Systeme wartbar";
 
         text = text.toLowerCase();
 
@@ -53,11 +53,14 @@ public class TextAnalysis {
         }
         String[] words = text.trim().split("\\s+");
         int maxLength = 0;
+        String longestWord = "";
         for (String word : words) {
             if (word.length() > maxLength) {
                 maxLength = word.length();
+                longestWord = word;
             }
         }
+        System.out.println("Longest word: " + longestWord);
         return maxLength;
     }
 
@@ -67,11 +70,14 @@ public class TextAnalysis {
         }
         String[] words = text.trim().split("\\s+");
         int minLength = Integer.MAX_VALUE;
+        String shortestWord = "";
         for (String word : words) {
             if (word.length() < minLength) {
                 minLength = word.length();
+                shortestWord = word;
             }
         }
+        System.out.println("Shortest word: " + shortestWord);
         return minLength;
     }
 
