@@ -24,17 +24,32 @@ public class Exercise_01 {
 
     }
 
-    public double calculatePrice(double price, int quantity, boolean isMemeber){
+    /***
+     * Calculate the total price based on price, quantity, and membership status
+     * @param price
+     * @param quantity
+     * @param isMemeber
+     * @return
+     */
+    public double calculatePrice(double price, int quantity, boolean isMemeber)
+    { // Calculate the total price based on price, quantity, and membership status
+
+        // Calculate the total price based on price and quantity
         double totalPrice = price * quantity;
 
-        if (isMemeber){
+        // Check if the customer is a member and apply the member discount
+        if (isMemeber){ // Check if the customer is a member and apply the member discount
+            // Apply the member discount
             totalPrice = totalPrice * this.MEMBER_DISCOUNT;
-        }
+        } // End of member discount check
 
-        if (totalPrice > 100){
+        // Check if the total price exceeds 100 and apply the bulk discount
+        if (totalPrice > 100){ // Check if the total price exceeds 100 and apply the bulk discount
+            // Apply the bulk discount
             totalPrice = totalPrice * this.BULK_DISCOUNT;
-        }
+        } // End of bulk discount check
 
+        // Return the final total price
         return totalPrice;
-    }
+    } // Calculate the total price based on price, quantity, and membership status
 }
