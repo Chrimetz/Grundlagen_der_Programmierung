@@ -1,5 +1,7 @@
 package Lecture.Library;
 
+import java.lang.classfile.Interfaces;
+
 public class Person {
     private String name;
     private String email;
@@ -24,3 +26,4 @@ public class Person {
         book.borrow(this);
     }
 }
+
